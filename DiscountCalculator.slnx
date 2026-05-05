@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="DiscountCalculator/DiscountCalculator.csproj" />
+  <Project Path="Test/Test.csproj" />
+</Solution>
